@@ -1,0 +1,1 @@
+const s=matchMedia("(prefers-reduced-motion: reduce)");function a(r,n){let t=0;const i=e=>{n(e,!1),t=requestAnimationFrame(i)};new IntersectionObserver(([e])=>{cancelAnimationFrame(t),t=0,e.isIntersecting&&(s.matches?n(performance.now(),!0):t=requestAnimationFrame(i))}).observe(r),s.matches&&r.addEventListener("click",()=>requestAnimationFrame(e=>n(e,!0)))}export{s as c,a as w};

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#050814"/>
+  <!-- Extruded top caps -->
+  <path d="M12 16L17.5 11.5H26L20.5 16H12Z" fill="#a5d8ff"/>
+  <path d="M38.5 16L44 11.5H52.5L47 16H38.5Z" fill="#a5d8ff"/>
+  <path d="M20.5 16L26 11.5L44 36.5L38.5 41L20.5 16Z" fill="#a5d8ff"/>
+  <!-- Extruded right depth walls -->
+  <path d="M47 16L52.5 11.5V48L47 52.5V16Z" fill="#1e3fd8"/>
+  <path d="M20.5 27.5L26 35V48L20.5 52.5V27.5Z" fill="#1e3fd8"/>
+  <!-- Front N monolith -->
+  <path d="M12 52.5V16H20.5L38.5 41V16H47V52.5H38.5L20.5 27.5V52.5H12Z" fill="#f6f8ff"/>
+</svg>

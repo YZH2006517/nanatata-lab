@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yzh2006517.github.io/nanatata-lab/sitemap.xml
